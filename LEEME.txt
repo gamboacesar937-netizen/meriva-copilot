@@ -1,10 +1,7 @@
-MERIVA COPILOT 1.0
-1. Descomprime el ZIP. Crea un repositorio público nuevo en GitHub, por ejemplo meriva-copilot. No reemplaces tu aplicación HVAC.
-2. Sube index.html, manifest.json, sw.js y los dos iconos a la raíz del repositorio.
-3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
-4. Abre la URL HTTPS que GitHub Pages indique en Chrome Android. Menú ⋮ > Instalar aplicación / Agregar a pantalla de inicio.
-5. Prueba la voz, activa GPS y concede permiso. Prueba el modo simulación antes de viajar. Usa la app en primer plano; no funciona como monitor fiable cuando Maps está en primer plano, se bloquea pantalla o el sistema suspende la app. Usa otro teléfono para Maps o pantalla dividida si el sistema lo permite. No manipules al conducir.
-6. Abre la ruta en Maps, comprueba que conserve 15D, Arco Norte y 132D y autopistas de cuota. No hay garantía de que Maps no recalcule. Los puntos de aviso son referencias aproximadas y los avisos no son instrucciones de giro. No hay servicio de tráfico ni accidentes integrado; revisa enlaces oficiales. Para regreso elige el sentido; los avisos son de proximidad en ambos sentidos.
-7. El cálculo de combustible no es lectura de tanque: ajusta litros reales estimados y registra cada recarga. El contador GPS puede omitir distancia si la señal es mala o se pausa la app. Descansos: temporizador de tiempo transcurrido, no de conducción efectiva.
-8. La app conserva datos en el navegador y guarda archivos básicos para uso sin conexión tras la primera carga. Maps y enlaces externos pueden necesitar datos; descarga el mapa desde Google Maps antes del viaje. No hay servidor ni comunicación automática con ChatGPT.
-Referencias: https://app.sct.gob.mx/sibuac_internet/ControllerUI?action=cmdReporteCasetas ; https://www.arconorte.com.mx/ ; https://developers.google.com/maps/documentation/urls/get-started ; https://esdocs.com/doc/1449507/autopista-caseta-ubicaci%C3%B3n-de-caseta-en-km-coordenada-lat...
+MERIVA COPILOT 2.0 — actualización
+1. Descomprime el ZIP. En el repositorio meriva-copilot, pestaña Código, rama main, usa + / Add file / Upload files.
+2. Sube los seis archivos en la raíz y confirma cambios. Conserva .github/workflows/static.yml (NO lo reemplaces ni cambies Pages).
+3. Comprueba Actions: publicación exitosa. Abre https://gamboacesar937-netizen.github.io/meriva-copilot/ en Chrome. Cierra/reabre la app si muestra V1.0. Si persiste, refresca en Chrome; no borres datos antes de exportar o guardar registros.
+4. Prueba GPS y voz estacionado. Ruta > Iniciar simulador > Siguiente punto. Sal del simulador antes de salir.
+5. Configura litros estimados, rendimiento, descanso y presupuesto. Usa Google Maps para indicaciones reales (preferentemente otro teléfono). Revisa que la ruta sea de cuota.
+Notas: el esquema y distancias son aproximados; no son navegación. No hay tráfico, cierres ni tarifas en vivo. La consulta de clima usa Open-Meteo y envía coordenadas redondeadas a dos decimales; requiere Internet. 074 solamente en red CAPUFE. Sin servidor; datos en el navegador y migración de ajustes/registros de V1 en la misma URL. El GPS/voz en segundo plano no están garantizados. Las alertas pueden fallar. No manipular conduciendo. La simulación no modifica registros reales de recorrido o avisos. El tiempo activo sin descanso se acumula durante GPS reciente visible; no es tiempo real al volante. El mapa es un esquema sin cartografía real; botón abre Maps. No se garantiza que el navegador conserve todos los datos; exporta bitácora.

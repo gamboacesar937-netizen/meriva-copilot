@@ -1,64 +1,68 @@
-MERIVA COPILOT 3.1 PRO — HIDALGO
-Actualización del 22 de diciembre de 2026. Destino: Cuautepec de Hinojosa.
+MERIVA COPILOT 3.2 PRO — HIDALGO RECTIFICADO
+22 dic 2026: nuevo enlace de Google Maps abierto y confirmado.
+Ida: 599.72 km (6 h 11 min sin escalas).
+Regreso: 603.96 km (6 h 17 min sin escalas).
+Se mantienen los paradores del sentido correcto y la casa en Cuautepec.
 
-ANTES DE ACTUALIZAR
-1. Abre tu versión actual en el teléfono. Ajustes > Exportar respaldo JSON.
-   Guarda el archivo en Descargas. No borres almacenamiento ni desinstales.
+ACTUALIZAR LA APP
+1. En la versión actual: Ajustes > Exportar respaldo JSON. Guárdalo.
+   NO borres almacenamiento ni desinstales la app.
 2. Descomprime el ZIP. Debes ver ocho archivos:
    index.html, copilot-pro.js, hidalgo-plan.js, sw.js, manifest.json,
    icon-192.png, icon-512.png y LEEME.txt.
-3. En tu repositorio de GitHub meriva-copilot, rama main, usa Code >
-   Add file > Upload files. Sube los ocho archivos en la raíz.
+3. En el repositorio GitHub meriva-copilot, rama main, abre Code >
+   Add file > Upload files. Sube esos ocho archivos a la raíz.
    Conserva .github/workflows/static.yml y la configuración de Pages.
-4. Confirma cambios y espera la publicación exitosa en Actions.
+   IMPORTANTE: NO subas el archivo separado de destino privado a GitHub.
+4. Confirma cambios; espera la publicación exitosa en Actions.
 5. Abre https://gamboacesar937-netizen.github.io/meriva-copilot/
-   Cierra la app y vuelve a abrirla; comprueba que diga COPILOT PRO 3.1.
-   Si aún muestra 3.0, refresca desde Chrome. No borres datos sin respaldo.
-   El almacenamiento sigue usando la clave de 2.0 y mantiene su historial.
-   Para restaurar: Ajustes > Importar respaldo JSON (reemplaza datos).
+   Cierra y vuelve a abrir. Comprueba que diga COPILOT PRO 3.2.
+   Si todavía muestra 3.1, refresca Chrome o Ajustes > actualizar.
+   No borres datos sin respaldo. El almacenamiento conserva la clave de
+   la versión 2.0 y sus gastos, bitácora y preferencias.
 
-PREPARACIÓN DEL VIAJE (ESTACIONADO)
-1. Abre Viaje > Destino privado. Pega las coordenadas exactas que te
-   proporcionó ChatGPT en el mensaje de entrega y pulsa Guardar destino.
-   Esta configuración se guarda localmente; no está escrita en el código
-   público ni se envía a GitHub. Los enlaces de navegación sí las envían a
-   Google Maps cuando los abres. No compartas un respaldo JSON que contenga
-   tu destino privado si no quieres revelar esas coordenadas.
-2. Viaje > Escenario de combustible: revisa rendimiento, precio y total
-   hipotético del tanque (40 o 45 L). Los 45 L NO se autorizan por esta app.
-   La opción de 40 L contempla la parada de respaldo de Jamay a la ida.
-   Si existe fuga o sospecha de fuga, no viajes ni cargues combustible.
-3. Pulsa Aplicar configuración del viaje si deseas usar los parámetros
-   del plan (9 km/L, $25/L, distancia, presupuesto); no registra gasolina,
-   no añade gastos ni reinicia kilometraje ni bitácora.
-4. Registra litros actuales por separado, SOLO cuando el vehículo esté
-   inspeccionado y conozcas el nivel, sin forzar el llenado.
-5. Seguridad: marca únicamente las comprobaciones realizadas.
-6. En Inicio, prueba voz y GPS estando estacionado. En Ruta, prueba
-   el simulador y ciérralo antes del viaje. Descarga mapas offline de Maps.
-7. Abre la app con Internet antes de salir para permitir que el service
-   worker almacene los recursos. Verifica después desconectando Internet.
-8. Para volver, en Ruta selecciona Regreso · El Salto. Cambia la dirección,
-   las paradas, los enlaces y la distancia; conserva tu historial.
+CONFIGURAR LA CASA DE TUS SUEGROS (OBLIGATORIO ANTES DE NAVEGAR)
+6. Descarga el archivo separado Destino-Privado-Hidalgo.json. En la
+   aplicación entra a Viaje > Importar destino privado y selecciónalo.
+   También puedes pegar las coordenadas exactas dadas en el chat y
+   pulsar Guardar coordenadas. No necesitas importar un respaldo completo.
+   Una configuración de la versión 3.1 requiere reconfirmación, porque
+   el último enlace difiere del anterior unos 2.8 metros.
+7. Comprueba que Navegar ruta oficial esté habilitado y abre el mapa.
+   Confirma el pin en Cuautepec. Los datos se guardan localmente, nunca
+   en el código público. Al abrir Maps compartes las coordenadas con
+   Google. Los respaldos JSON pueden incluir el destino privado.
+8. Google Maps: desactiva Evitar peajes. Verifica MEX 15D y Arco Norte.
+   No aceptes desvíos por libre o retornos para cargar, salvo que la
+   seguridad y las indicaciones de autoridades te lo exijan.
 
-NOVEDADES DE 3.1
-- Viaje Hidalgo para 3 personas, dos cargas principales y parada de respaldo.
-- Ida 600 km: Jamay, Trébol 2 Sur, Hidrosina 982 Tula Sur, Cuautepec.
-- Regreso 604 km: Hidrosina 981 Tula Norte, La Conquista Copándaro, El Salto.
-- Hora de salida/ventanas de llegada orientativas, enlaces de cada parada.
-- Calculadora de escenarios con reserva, alerta de margen bajo e inviable.
-- Casetas de referencia, TAG PASE, $7,000 efectivo + $10,000 en cuenta.
-- Lista de seguridad ampliada, teléfonos Red Vía Corta y Arco Norte.
-- Conserva GPS, voz, simulador, modo carretera, gastos y bitácora mecánica.
-- Respaldos compatibles con versiones 1.0, 2.0, 3.0 y 3.1.
+PLAN Y SEGURIDAD
+- Viaje para 3 personas: 9 km/L conservadores, $25/L como presupuesto.
+- Escenario 40 L: parada de respaldo en Jamay; 45 L solo si inspección
+  profesional confirma que el tanque y el sistema están en condiciones.
+- Ida: Jamay, Trébol 2 Sur, Hidrosina 982 Tula Sur.
+- Regreso: Hidrosina 981 Tula Norte, La Conquista Copándaro.
+- Si sospechas fuga de gasolina o hay olor/derrame, no salgas ni cargues
+  hasta inspeccionar y reparar. No fuerces el llenado.
+- Las cargas son escenarios, no lecturas de sensor ni órdenes de carga.
+- Casetas principales: $828 + $140 + $398 = $1,366. Con margen de
+  acceso Guadalajara–Zapotlanejo $80: $1,446. Reserva $1,500 por sentido.
+- Presupuesto conserva $7,000 efectivo y $10,000 disponibles en cuenta.
+- Aplica el plan si deseas actualizar las preferencias de viaje.
+  No registra gasolina, gastos, odómetro ni modifica la bitácora.
+- En Seguridad marca únicamente las verificaciones realizadas.
+- En Ruta el trazado central se simplificó y excluye extremos residenciales.
+  La alerta opcional de corredor usa 2 km, tres lecturas, 30 segundos;
+  no detecta vías paralelas cercanas ni confirma uso de autopista.
+- Prueba voz y GPS estacionado, prueba y cierra el simulador; descarga
+  mapas offline de Google Maps. Abre la app con Internet antes de salir
+  y comprueba que abre sin Internet.
+- Para regresar selecciona Ruta > Regreso. Revalida accesos y cierres.
+- No manipules el celular conduciendo; que tu acompañante lo use.
 
 LÍMITES
-No lee ECU, tanque ni sensores mecánicos. El GPS y la voz dependen del
-dispositivo/permisos y pueden suspenderse en segundo plano. Las rutas
-se planificaron el 22 de diciembre; horarios y precios no son en vivo.
-Revisa las condiciones y accesos antes de viajar, especialmente el regreso.
-El mapa local es esquemático. Usa Maps para navegar; Maps puede recalcular.
-No manipules el teléfono conduciendo. Usa el copiloto o detente.
-El plan requiere inspección real, no certifica que la Meriva esté apta.
-El fondo de emergencia es reserva, no un gasto. El presupuesto local es
-estimado para hospedaje familiar y 350–500 km de paseos.
+La app no lee ECU, tanque, odómetro ni sensores reales. GPS, voz y bloqueo
+de pantalla dependen del teléfono y sus permisos. Los kilómetros, ETA,
+precio, horarios y tarifas son estimaciones y referencias del 22 dic 2026,
+no tránsito en vivo ni navegación de giro. Usa Maps como navegador.
+No certifica que el vehículo esté apto para viajar.

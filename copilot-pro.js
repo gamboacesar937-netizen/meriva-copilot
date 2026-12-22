@@ -82,7 +82,7 @@
   const flags=['restWarn','fuelWarn','voice','vibration','night','corridor','fuelConfirmed'];
   function normalize(raw){
     if(!raw||Object.getPrototypeOf(raw)!==Object.prototype)throw Error('El respaldo debe ser un objeto JSON.');
-    if(!['1.0','2.0','3.0','3.1'].includes(String(raw.version)))throw Error('Versión de respaldo no compatible.');
+    if(!['1.0','2.0','3.0','3.1','3.2'].includes(String(raw.version)))throw Error('Versión de respaldo no compatible.');
     if(!('km'in raw)||!('eff'in raw))throw Error('Faltan datos de recorrido.');
     const out={...defaults};
     for(const [k,[lo,hi]]of Object.entries(ranges))if(k in raw){
@@ -99,6 +99,7 @@
       const f=raw.privateDestination.trim();if(f){const p=f.split(',').map(x=>x.trim());if(p.length!==2||p.some(x=>!/^[-+]?\d+(?:\.\d+)?$/.test(x)))throw Error('Destino privado inválido.');const [a,b]=p.map(Number);if(a<19.8||a>20.3||b< -98.7||b> -97.9)throw Error('Destino fuera de la zona de viaje.');}
       out.privateDestination=f;
     }
+    if('privateDestinationRevision'in raw){if(!validText(raw.privateDestinationRevision,40))throw Error('Revisión de destino inválida.');out.privateDestinationRevision=raw.privateDestinationRevision;}
     if('direction'in raw){if(!['out','back'].includes(raw.direction))throw Error('Sentido inválido.');out.direction=raw.direction}
     function arr(k,validate){
       if(!(k in raw))return [];

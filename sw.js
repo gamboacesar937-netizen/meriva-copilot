@@ -1,5 +1,5 @@
-const CACHE='meriva-copilot-v31-hidalgo-20261222';
-const FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./copilot-pro.js','./hidalgo-plan.js'];
+const CACHE='meriva-copilot-v32-hidalgo-20261222';
+const FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./copilot-pro.js?v=32','./hidalgo-plan.js?v=32'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('meriva-copilot')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{

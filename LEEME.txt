@@ -1,44 +1,64 @@
-MERIVA COPILOT 3.0 PRO — actualización de la app existente
+MERIVA COPILOT 3.1 PRO — HIDALGO
+Actualización del 22 de diciembre de 2026. Destino: Cuautepec de Hinojosa.
 
 ANTES DE ACTUALIZAR
-1. Abre tu aplicación 2.0 en el teléfono. Ajustes > Exportar bitácora JSON.
+1. Abre tu versión actual en el teléfono. Ajustes > Exportar respaldo JSON.
    Guarda el archivo en Descargas. No borres almacenamiento ni desinstales.
-2. Descomprime Meriva-Copilot-3.0-PRO.zip. Debes ver index.html, copilot-pro.js,
-   sw.js, manifest.json, icon-192.png, icon-512.png y este LEEME.txt.
-3. Abre tu repositorio GitHub meriva-copilot, rama main.
-   En Code > Add file > Upload files, sube los siete archivos en la raíz.
+2. Descomprime el ZIP. Debes ver ocho archivos:
+   index.html, copilot-pro.js, hidalgo-plan.js, sw.js, manifest.json,
+   icon-192.png, icon-512.png y LEEME.txt.
+3. En tu repositorio de GitHub meriva-copilot, rama main, usa Code >
+   Add file > Upload files. Sube los ocho archivos en la raíz.
    Conserva .github/workflows/static.yml y la configuración de Pages.
-4. Confirma cambios y espera el resultado exitoso en Actions.
-5. Abre tu sitio en Chrome:
-   https://gamboacesar937-netizen.github.io/meriva-copilot/
-   Cierra y vuelve a abrir la app para recibir la actualización.
-   Si sigue mostrando 2.0, refresca; no borres datos sin respaldo.
-   Se conserva la clave de almacenamiento local de la versión 2.0.
-   Si necesitas restaurar: Ajustes > Importar respaldo JSON (reemplaza datos).
+4. Confirma cambios y espera la publicación exitosa en Actions.
+5. Abre https://gamboacesar937-netizen.github.io/meriva-copilot/
+   Cierra la app y vuelve a abrirla; comprueba que diga COPILOT PRO 3.1.
+   Si aún muestra 3.0, refresca desde Chrome. No borres datos sin respaldo.
+   El almacenamiento sigue usando la clave de 2.0 y mantiene su historial.
+   Para restaurar: Ajustes > Importar respaldo JSON (reemplaza datos).
 
-ANTES DE SALIR
-- Viaje > Cargar distancia confirmada (599 km según el plan previo).
-- Confirma el rendimiento, los litros actuales, la reserva y el precio por litro.
-  Sin confirmar litros no se muestran autonomía ni recomendaciones de cantidad.
-- Seguridad > marca cada revisión que efectivamente hiciste.
-- Inicio > prueba la voz y GPS estando estacionado.
-- En Ruta prueba el simulador y sal del simulador antes de viajar.
-- Descarga mapas offline en Google Maps por separado.
-- Abre la aplicación en línea antes del viaje para que guarde sus archivos.
+PREPARACIÓN DEL VIAJE (ESTACIONADO)
+1. Abre Viaje > Destino privado. Pega las coordenadas exactas que te
+   proporcionó ChatGPT en el mensaje de entrega y pulsa Guardar destino.
+   Esta configuración se guarda localmente; no está escrita en el código
+   público ni se envía a GitHub. Los enlaces de navegación sí las envían a
+   Google Maps cuando los abres. No compartas un respaldo JSON que contenga
+   tu destino privado si no quieres revelar esas coordenadas.
+2. Viaje > Escenario de combustible: revisa rendimiento, precio y total
+   hipotético del tanque (40 o 45 L). Los 45 L NO se autorizan por esta app.
+   La opción de 40 L contempla la parada de respaldo de Jamay a la ida.
+   Si existe fuga o sospecha de fuga, no viajes ni cargues combustible.
+3. Pulsa Aplicar configuración del viaje si deseas usar los parámetros
+   del plan (9 km/L, $25/L, distancia, presupuesto); no registra gasolina,
+   no añade gastos ni reinicia kilometraje ni bitácora.
+4. Registra litros actuales por separado, SOLO cuando el vehículo esté
+   inspeccionado y conozcas el nivel, sin forzar el llenado.
+5. Seguridad: marca únicamente las comprobaciones realizadas.
+6. En Inicio, prueba voz y GPS estando estacionado. En Ruta, prueba
+   el simulador y ciérralo antes del viaje. Descarga mapas offline de Maps.
+7. Abre la app con Internet antes de salir para permitir que el service
+   worker almacene los recursos. Verifica después desconectando Internet.
+8. Para volver, en Ruta selecciona Regreso · El Salto. Cambia la dirección,
+   las paradas, los enlaces y la distancia; conserva tu historial.
 
-NOVEDADES
-Modo carretera (interfaz enfocada), cálculo de combustible y costos, progreso
-de lista de salida, módulo Meriva con historial conocido y kilometraje editable,
-observaciones OBD manuales, restauración y exportación JSON. Mantiene alertas,
-esquema de ruta, referencias aproximadas, gastos, simulador y preferencias V2.
+NOVEDADES DE 3.1
+- Viaje Hidalgo para 3 personas, dos cargas principales y parada de respaldo.
+- Ida 600 km: Jamay, Trébol 2 Sur, Hidrosina 982 Tula Sur, Cuautepec.
+- Regreso 604 km: Hidrosina 981 Tula Norte, La Conquista Copándaro, El Salto.
+- Hora de salida/ventanas de llegada orientativas, enlaces de cada parada.
+- Calculadora de escenarios con reserva, alerta de margen bajo e inviable.
+- Casetas de referencia, TAG PASE, $7,000 efectivo + $10,000 en cuenta.
+- Lista de seguridad ampliada, teléfonos Red Vía Corta y Arco Norte.
+- Conserva GPS, voz, simulador, modo carretera, gastos y bitácora mecánica.
+- Respaldos compatibles con versiones 1.0, 2.0, 3.0 y 3.1.
 
 LÍMITES
-No lee la ECU, el tanque ni la temperatura del motor. GPS, voz y wake lock
-dependen de permisos/navegador y pueden suspenderse en segundo plano.
-Las posiciones de ruta son referencias aproximadas; no son navegación,
-tráfico, casetas en vivo ni garantías de llegada. Usa Google Maps por separado.
-Clima requiere Internet y envía coordenadas redondeadas a Open-Meteo.
-El mapa local es esquemático, no cartografía navegable. El respaldo es local.
-El 074 se limita a la red CAPUFE. Para otros tramos consulta la señalización.
-No manipules la aplicación conduciendo. No presupone que el vehículo esté
-listo para salir. El diagnóstico y el historial son registros, no certificaciones.
+No lee ECU, tanque ni sensores mecánicos. El GPS y la voz dependen del
+dispositivo/permisos y pueden suspenderse en segundo plano. Las rutas
+se planificaron el 22 de diciembre; horarios y precios no son en vivo.
+Revisa las condiciones y accesos antes de viajar, especialmente el regreso.
+El mapa local es esquemático. Usa Maps para navegar; Maps puede recalcular.
+No manipules el teléfono conduciendo. Usa el copiloto o detente.
+El plan requiere inspección real, no certifica que la Meriva esté apta.
+El fondo de emergencia es reserva, no un gasto. El presupuesto local es
+estimado para hospedaje familiar y 350–500 km de paseos.

@@ -39,8 +39,9 @@
   $('fuelPrice').onchange=$('fuelDistance').onchange=updateFuelSettings;
   $('loadHidalgo').onclick=()=>{
     if(sim){alert('Sal de la simulación para modificar tu viaje real.');return}
-    $('plannedKm').value=599; $('fuelDistance').value=599;
-    s.fuelDistance=599;config();renderFuelPlan();
+    const distance=Math.round(HIDALGO.distance[s.direction]);
+    $('plannedKm').value=distance; $('fuelDistance').value=distance;
+    s.fuelDistance=distance;config();renderFuelPlan();
   };
   // Hook into original render and keep the added information consistent.
   const originalRenderStats=renderStats;
@@ -77,19 +78,27 @@
   }
   window.addEventListener('online',storageState);window.addEventListener('offline',storageState);
   // Validate all imported data before replacing the live state. Unknown fields are ignored.
-  const ranges={km:[0,1e7],refuelKm:[0,1e7],liters:[0,100],eff:[1,40],reserve:[1,30],interval:[30,180],activeSec:[0,1e8],budget:[0,1e6],tollBudget:[0,1e6],plannedKm:[0,5000],plannedSpeed:[10,110],limit:[0,130],legStartKm:[0,1e7],carOdo:[0,9999999],fuelPrice:[0,150],fuelDistance:[1,5000]};
+  const ranges={km:[0,1e7],refuelKm:[0,1e7],liters:[0,100],eff:[1,40],reserve:[1,30],interval:[30,180],activeSec:[0,1e8],budget:[0,1e6],tollBudget:[0,1e6],plannedKm:[0,5000],plannedSpeed:[10,110],limit:[0,130],legStartKm:[0,1e7],carOdo:[0,9999999],fuelPrice:[0,150],fuelDistance:[1,5000],planEff:[5,20],planPrice:[1,60],planTarget:[40,45]};
   const flags=['restWarn','fuelWarn','voice','vibration','night','corridor','fuelConfirmed'];
   function normalize(raw){
     if(!raw||Object.getPrototypeOf(raw)!==Object.prototype)throw Error('El respaldo debe ser un objeto JSON.');
-    if(!['1.0','2.0','3.0'].includes(String(raw.version)))throw Error('Versión de respaldo no compatible.');
+    if(!['1.0','2.0','3.0','3.1'].includes(String(raw.version)))throw Error('Versión de respaldo no compatible.');
     if(!('km'in raw)||!('eff'in raw))throw Error('Faltan datos de recorrido.');
     const out={...defaults};
     for(const [k,[lo,hi]]of Object.entries(ranges))if(k in raw){
       if(!finite(raw[k],lo,hi))throw Error('Valor inválido: '+k);
+      if(k==='planTarget'&&![40,45].includes(raw[k]))throw Error('Objetivo inválido.');
       out[k]=raw[k];
     }
     if(out.refuelKm>out.km||out.legStartKm>out.km)throw Error('Kilometraje de referencia inválido.');
     for(const k of flags)if(k in raw){if(typeof raw[k]!=='boolean')throw Error('Preferencia inválida: '+k);out[k]=raw[k]}
+    if(out.liters>52){out.liters=0;out.fuelConfirmed=false;}
+    if('privateDestination'in raw){
+      if(!validText(raw.privateDestination,80))throw Error('Destino privado inválido.');
+      // Validate syntax and zone without changing the running application.
+      const f=raw.privateDestination.trim();if(f){const p=f.split(',').map(x=>x.trim());if(p.length!==2||p.some(x=>!/^[-+]?\d+(?:\.\d+)?$/.test(x)))throw Error('Destino privado inválido.');const [a,b]=p.map(Number);if(a<19.8||a>20.3||b< -98.7||b> -97.9)throw Error('Destino fuera de la zona de viaje.');}
+      out.privateDestination=f;
+    }
     if('direction'in raw){if(!['out','back'].includes(raw.direction))throw Error('Sentido inválido.');out.direction=raw.direction}
     function arr(k,validate){
       if(!(k in raw))return [];

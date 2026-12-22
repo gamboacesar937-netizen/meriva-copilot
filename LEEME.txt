@@ -1,7 +1,44 @@
-MERIVA COPILOT 2.0 — actualización
-1. Descomprime el ZIP. En el repositorio meriva-copilot, pestaña Código, rama main, usa + / Add file / Upload files.
-2. Sube los seis archivos en la raíz y confirma cambios. Conserva .github/workflows/static.yml (NO lo reemplaces ni cambies Pages).
-3. Comprueba Actions: publicación exitosa. Abre https://gamboacesar937-netizen.github.io/meriva-copilot/ en Chrome. Cierra/reabre la app si muestra V1.0. Si persiste, refresca en Chrome; no borres datos antes de exportar o guardar registros.
-4. Prueba GPS y voz estacionado. Ruta > Iniciar simulador > Siguiente punto. Sal del simulador antes de salir.
-5. Configura litros estimados, rendimiento, descanso y presupuesto. Usa Google Maps para indicaciones reales (preferentemente otro teléfono). Revisa que la ruta sea de cuota.
-Notas: el esquema y distancias son aproximados; no son navegación. No hay tráfico, cierres ni tarifas en vivo. La consulta de clima usa Open-Meteo y envía coordenadas redondeadas a dos decimales; requiere Internet. 074 solamente en red CAPUFE. Sin servidor; datos en el navegador y migración de ajustes/registros de V1 en la misma URL. El GPS/voz en segundo plano no están garantizados. Las alertas pueden fallar. No manipular conduciendo. La simulación no modifica registros reales de recorrido o avisos. El tiempo activo sin descanso se acumula durante GPS reciente visible; no es tiempo real al volante. El mapa es un esquema sin cartografía real; botón abre Maps. No se garantiza que el navegador conserve todos los datos; exporta bitácora.
+MERIVA COPILOT 3.0 PRO — actualización de la app existente
+
+ANTES DE ACTUALIZAR
+1. Abre tu aplicación 2.0 en el teléfono. Ajustes > Exportar bitácora JSON.
+   Guarda el archivo en Descargas. No borres almacenamiento ni desinstales.
+2. Descomprime Meriva-Copilot-3.0-PRO.zip. Debes ver index.html, copilot-pro.js,
+   sw.js, manifest.json, icon-192.png, icon-512.png y este LEEME.txt.
+3. Abre tu repositorio GitHub meriva-copilot, rama main.
+   En Code > Add file > Upload files, sube los siete archivos en la raíz.
+   Conserva .github/workflows/static.yml y la configuración de Pages.
+4. Confirma cambios y espera el resultado exitoso en Actions.
+5. Abre tu sitio en Chrome:
+   https://gamboacesar937-netizen.github.io/meriva-copilot/
+   Cierra y vuelve a abrir la app para recibir la actualización.
+   Si sigue mostrando 2.0, refresca; no borres datos sin respaldo.
+   Se conserva la clave de almacenamiento local de la versión 2.0.
+   Si necesitas restaurar: Ajustes > Importar respaldo JSON (reemplaza datos).
+
+ANTES DE SALIR
+- Viaje > Cargar distancia confirmada (599 km según el plan previo).
+- Confirma el rendimiento, los litros actuales, la reserva y el precio por litro.
+  Sin confirmar litros no se muestran autonomía ni recomendaciones de cantidad.
+- Seguridad > marca cada revisión que efectivamente hiciste.
+- Inicio > prueba la voz y GPS estando estacionado.
+- En Ruta prueba el simulador y sal del simulador antes de viajar.
+- Descarga mapas offline en Google Maps por separado.
+- Abre la aplicación en línea antes del viaje para que guarde sus archivos.
+
+NOVEDADES
+Modo carretera (interfaz enfocada), cálculo de combustible y costos, progreso
+de lista de salida, módulo Meriva con historial conocido y kilometraje editable,
+observaciones OBD manuales, restauración y exportación JSON. Mantiene alertas,
+esquema de ruta, referencias aproximadas, gastos, simulador y preferencias V2.
+
+LÍMITES
+No lee la ECU, el tanque ni la temperatura del motor. GPS, voz y wake lock
+dependen de permisos/navegador y pueden suspenderse en segundo plano.
+Las posiciones de ruta son referencias aproximadas; no son navegación,
+tráfico, casetas en vivo ni garantías de llegada. Usa Google Maps por separado.
+Clima requiere Internet y envía coordenadas redondeadas a Open-Meteo.
+El mapa local es esquemático, no cartografía navegable. El respaldo es local.
+El 074 se limita a la red CAPUFE. Para otros tramos consulta la señalización.
+No manipules la aplicación conduciendo. No presupone que el vehículo esté
+listo para salir. El diagnóstico y el historial son registros, no certificaciones.

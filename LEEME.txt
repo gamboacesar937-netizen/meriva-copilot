@@ -1,86 +1,85 @@
-MERIVA COPILOT 4.0.1 — APEX · REVISIÓN VALIDADA
-Chevrolet Meriva Comfort 2005 · 1.8 8V
-24 de diciembre de 2026
-Evolución independiente de MERIVA COPILOT 3.2 PRO
+MERIVA COPILOT 5.0 — NEURAL DRIVE
+Chevrolet Meriva Comfort 2005 · 1.8 8V manual
+24 diciembre 2026 · Edición PWA
 ================================================
 
-ANTES DE ACTUALIZAR
+INSTALACIÓN Y ACTUALIZACIÓN
 1. Abre tu Copilot actual > Ajustes > Exportar respaldo JSON. Guárdalo.
-2. No desinstales ni borres el almacenamiento.
-3. Descomprime este ZIP. Sube los archivos que están en su raíz a:
+2. No borres los datos del navegador ni desinstales la app.
+3. Descomprime este ZIP. Sube los 13 archivos de su raíz al repositorio
    https://github.com/gamboacesar937-netizen/meriva-copilot
-   Rama main > Add file > Upload files. Reemplaza los archivos anteriores.
-   Conserva la carpeta .github/workflows y la configuración de Pages.
-4. Confirma el commit. Espera el éxito de GitHub Actions.
-5. Abre desde Chrome:
-   https://gamboacesar937-netizen.github.io/meriva-copilot/
-   Comprueba que el encabezado diga MERIVA APEX / COPILOT 4.0.1.
-   Si aparece la versión anterior, cierra y vuelve a abrir. En Ajustes,
-   puedes solicitar actualizar. Nunca borres datos sin respaldo.
-6. Desde Chrome, usa Instalar aplicación / Añadir a pantalla de inicio.
+   Rama main > Add file > Upload files. Reemplaza archivos anteriores.
+   Conserva la configuración de Pages y .github/workflows.
+4. Confirma el commit y espera que GitHub Pages termine de publicar.
+5. Abre https://gamboacesar937-netizen.github.io/meriva-copilot/
+   Comprueba el encabezado COPILOT 5.0 / MERIVA NEURAL DRIVE.
+   Si aparece la versión anterior, cierra y reabre; solicita actualización
+   desde Ajustes. Nunca borres datos sin respaldo.
+6. En Chrome, Instalar aplicación / Añadir a pantalla de inicio.
+   Si cambias de origen o navegador, importa el respaldo desde Ajustes.
 
-NOVEDADES
-• Cockpit digital, tres estilos (ámbar, hielo, sport), modo nocturno.
-• Modelo 3D estilizado e interactivo de Meriva. Arrastra horizontalmente,
-  gira con el botón y elige color. No es un escaneo ni réplica exacta.
-• Centro técnico: guía offline de 7 síntomas, mediciones manuales,
-  intervalos personalizados por kilometraje y calculadora de consumo.
-• Trayectos: activa GPS, pulsa Iniciar registro y, antes de cerrar, pulsa
-  Guardar trayecto. Si cierras accidentalmente, el trayecto activo
-  se recupera como pausa y puedes continuarlo o guardarlo. Historial local
-  con distancia acumulada, tiempo
-  transcurrido y CSV. No guarda coordenadas de esos trayectos.
-• La simulación sigue separada del recorrido real.
-• Backups JSON incluyen los nuevos registros y conservan compatibilidad
-  con versiones 1.0, 2.0, 3.0, 3.1, 3.2 y 4.0.
-• Conserva plan Hidalgo, ruta esquemática, voz, gastos, seguridad,
-  diagnóstico manual, odómetro, historial mecánico y destino privado.
+CENTRO NEURAL
+En Inicio, pulsa NEURAL o el icono Neural en el menú inferior.
+• Garaje: expediente principal de la Meriva y otros perfiles independientes,
+  selección de sistemas del coche, lista de piezas/SKU, notas y costos.
+  Odómetro principal conserva su bitácora. El modelo 3D sigue disponible.
+• Mapa: importa GPX o GeoJSON (3 MB, 5,000 coordenadas de línea, 150 puntos),
+  desplaza y amplía el trazado, registra referencias manuales o usando GPS,
+  exporta GeoJSON; carga el corredor histórico ida/regreso de Hidalgo.
+  El visor funciona con tu archivo local, sin mapa base de carreteras.
+  No calcula rutas de giro, tráfico ni caminos: usa un navegador vial.
+• MERY: asistente local de reglas que usa los registros confirmados y
+  responde sobre mantenimiento, gasolina, OBD, refacciones, síntomas,
+  odómetro y viaje. Dictado/lectura dependen del navegador; el reconocimiento
+  puede procesarse externamente y pide autorización. No es un LLM.
+• OBD: catálogo manual básico de códigos y panel de RPM, temperatura,
+  velocidad y voltaje. En PWA no hay conexión Bluetooth clásico/ELM327.
+  No muestra lecturas inventadas. Se entrega aparte un proyecto Android
+  experimental con puente de lectura; no es una APK compilada.
+• Media: selecciona archivos de audio propios/autorizados del dispositivo,
+  crea lista temporal y usa controles de reproducción. No incluye música
+  ni descarga streaming. La lista no persiste después de recargar.
+• Datos: gráfica de los 12 consumos recientes, promedio ponderado,
+  costo por km y CSV. Informe de expediente imprimible/guardable como PDF
+  si el navegador ofrece esa opción.
+• Tablero: seis estilos y control de visibilidad de seis widgets.
+  HUD GPS en pantalla completa y modo espejo; no es un proyector físico.
+• Plugins: fichas y listas de comprobación de usuario en JSON validado,
+  con ejemplo descargable. No ejecuta código de terceros.
+• Respaldo JSON: incluye el centro Neural y los registros anteriores.
+  Los datos son locales, sin cuenta ni servidor. Guárdalos fuera del app.
 
-PRIVACIDAD Y VIAJE
-No publiques el JSON de respaldo: puede incluir el destino privado.
-La ruta de Hidalgo solo funciona con la configuración privada ya guardada
-o importada desde Viaje. No se incluye domicilio ni coordenada privada
-exacta nueva en el ZIP. La planificación anterior tiene referencias
-del 22 dic de 2026 y no es información en vivo. Si estás de regreso,
-selecciona Ruta > Regreso y confirma. Google Maps debe encargarse de
-navegar (puedes descargar mapas de Google Maps antes de viajar).
+CONSERVA DE APEX
+GPS, tablero de carretera, historial de trayectos, 3D ilustrativo,
+diagnóstico guiado, mediciones manuales, intervalos personalizados,
+consumo, gastos, seguridad, mantenimiento, destino privado, plan Hidalgo.
+La Meriva conserva su historial confirmado hasta los registros existentes;
+la versión no supone un kilometraje nuevo.
 
-LÍMITES
-No es una APK Android nativa ni un launcher de estéreo. Es una PWA.
-No conecta por Bluetooth clásico al ELM327 ni lee sensores de la ECU.
-No inventa RPM, voltaje, temperatura o nivel de combustible. Clima
-exterior y temperatura del motor son cosas diferentes.
-Los intervalos de servicio son definidos por el usuario, no oficiales.
-El modelo 3D es una ilustración original generada con geometría 3D.
-Sin internet funciona la interfaz después de una carga exitosa en HTTPS,
-si el navegador conserva la caché. No contiene cartografía descargable
-ni navegación de giro propia.
-GPS depende de permisos, señal y app visible. La distancia es estimada;
-no sustituye el odómetro. El trayecto activo se conserva mientras el navegador mantenga sus datos;
-reactiva GPS si deseas continuarlo. No registra en segundo plano. No uses el teléfono al conducir.
-No conduzcas si hay olor fuerte o fuga de combustible; solicita revisión.
-No manipules el teléfono en marcha. Configura todo estacionado.
+LÍMITES Y PRIVACIDAD
+- La referencia de Hidalgo corresponde a la planificación anterior del
+  22 dic 2026; no son datos en vivo. Confirma la dirección ida/regreso.
+- No publiques tu respaldo: puede incluir datos privados y coordenadas.
+- GPS, voz, clima y enlaces externos dependen de permisos, equipo y red.
+- El shell PWA puede trabajar offline tras una primera carga HTTPS, si
+  la caché y datos siguen disponibles; no hay cartografía mundial interna.
+- GPS no sustituye el odómetro; ruta y autonomía son aproximadas.
+- La app no registra GPS en segundo plano ni controla el vehículo.
+- No manipules el teléfono conduciendo. Configura todo estacionado.
+- Los intervalos y fichas de usuario no son especificaciones oficiales.
+- No conduzcas si hay olor fuerte o fuga de combustible; solicita revisión.
 
-VALIDACIÓN REAL DE NAVEGADOR — 24 DIC 2026
-Se realizaron 16 pruebas automáticas en Chrome con datos ficticios:
-- Migración 3.2 conserva gastos, mantenimiento y kilometraje.
-- Registro manual válido y rechazo de valores fuera de rango.
-- Intervalos por kilometraje.
-- Consumo 100 km / 10 L = 10 km/L; a $25/L = $2.50/km.
-- Simulación aislada del recorrido real.
-- GPS simulado suma distancia y calcula 54 km/h desde la señal de prueba.
-- Trayecto activo guardado, recuperado tras recarga y archivado una sola vez.
-- Exportación JSON con registros, CSV, importación inválida rechazada
-  y restauración de respaldo válida con recarga.
-- Service worker activo y los 9 recursos precargados.
-- Pantalla de escritorio sin desbordamiento horizontal.
-Se verificaron además las siete pestañas y el modo carretera a 360, 390
-y 844 px (horizontal); se inspeccionó visualmente escritorio y móvil,
-se corrigió la perspectiva del modelo 3D y se probó cambio de color,
-giro, temas, diagnóstico y persistencia.
-Prueba adicional: al retirar temporalmente el HTML del servidor,
-Chrome abrió la interfaz desde la caché y conservó registros visibles.
-Pruebas de GPS con posiciones simuladas; no se condujo un vehículo real.
-Faltan validación física del GPS y voz de tu teléfono y prueba sin red
-en tu dispositivo. No hay OBD real ni cartografía offline interna.
-El ZIP no contiene datos de prueba ni páginas del banco de pruebas.
+VALIDACIÓN
+33 pruebas automáticas en Chrome con datos ficticios: migración 3.2,
+mediciones, intervalos, cálculo de consumo, perfiles independientes,
+refacciones, analítica, MERY, DTC manual, importación GPX/GeoJSON y
+rechazo de mapa inválido, widgets, informe, rechazo de archivo no audio,
+corredor Hidalgo, puntos, exportación de mapa, plugins, HUD, aislamiento
+del simulador, GPS de prueba, persistencia del trayecto, exportación JSON
+y CSV, rechazo de respaldo inválido, restauración completa, precarga de
+12 recursos del service worker y ausencia de desbordamiento horizontal.
+Verificadas las 8 pestañas y modo carretera a 360, 390 y 844 px.
+Revisión visual del centro Neural en móvil.
+GPS simulado, no prueba en carretera. Sin prueba de audio/voz en tu
+dispositivo ni conexión física a una ECU. El APK no está compilado.
+El ZIP PWA no contiene el banco de pruebas ni datos ficticios.

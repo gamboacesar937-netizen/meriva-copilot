@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Meriva Copilot 4.0.1 APEX",
-  "short_name": "Meriva APEX",
+  "name": "Meriva Copilot 5.0 Neural Drive",
+  "short_name": "Meriva Neural",
   "description": "Cockpit digital y centro técnico personal",
   "start_url": "./",
   "scope": "./",

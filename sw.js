@@ -1,5 +1,5 @@
-const CACHE='meriva-copilot-v401-apex-final-20261224';
-const FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./copilot-pro.js?v=401f','./hidalgo-plan.js?v=401f','./apex.js?v=401f','./apex.css?v=401f'];
+const CACHE='meriva-copilot-v500-neural-20261224';
+const FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./copilot-pro.js?v=500','./hidalgo-plan.js?v=500','./apex.js?v=500','./apex.css?v=500','./neural.css?v=500','./neural-core.js?v=500','./neural.js?v=500'];
 const HOME=new URL('./',self.registration.scope).pathname;
 const INDEX=new URL('./index.html',self.registration.scope).pathname;
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));

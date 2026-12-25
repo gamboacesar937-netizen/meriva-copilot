@@ -3,8 +3,9 @@
 const T=(id,t)=>$(id).textContent=t, fmt=n=>Number(n).toLocaleString('es-MX',{minimumFractionDigits:1,maximumFractionDigits:1}), id=()=>crypto.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2), date=()=>new Date().toLocaleString('es-MX');
 const safeList=k=>Array.isArray(s[k])?s[k]:(s[k]=[]);
 const hms=sec=>{const m=Math.floor(Math.max(0,sec)/60);return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
-function theme(){document.body.dataset.theme=['amber','ice','red'].includes(s.apexTheme)?s.apexTheme:'amber'; T('apexTheme',({amber:'Ámbar',ice:'Hielo',red:'Sport'})[document.body.dataset.theme]);draw()}
-$('apexTheme').onclick=()=>{const modes=['amber','ice','red'];s.apexTheme=modes[(modes.indexOf(s.apexTheme)+1)%modes.length];save();theme()};
+function theme(){document.body.dataset.theme=['amber','ice','red','neon','classic','forest'].includes(s.apexTheme)?s.apexTheme:'amber'; T('apexTheme',({amber:'Ámbar',ice:'Hielo',red:'Sport',neon:'Neural',classic:'Clásico',forest:'Táctico'})[document.body.dataset.theme]);draw()}
+window.apexApplyTheme=theme;
+$('apexTheme').onclick=()=>{const modes=['amber','ice','red','neon','classic','forest'];s.apexTheme=modes[(modes.indexOf(s.apexTheme)+1)%modes.length];save();theme()};
 $('apexFullscreen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else T('status','Pantalla completa no disponible. Instala la PWA.')}catch{T('status','Pantalla completa no disponible en este navegador.')}};
 const canvas=$('meriva3d'),ctx=canvas.getContext('2d');
 const colors={silver:'#b1c1ce',black:'#39434e',blue:'#3679ab',red:'#b54b43',white:'#e1e6e5'};

@@ -1,68 +1,86 @@
-MERIVA COPILOT 3.2 PRO — HIDALGO RECTIFICADO
-22 dic 2026: nuevo enlace de Google Maps abierto y confirmado.
-Ida: 599.72 km (6 h 11 min sin escalas).
-Regreso: 603.96 km (6 h 17 min sin escalas).
-Se mantienen los paradores del sentido correcto y la casa en Cuautepec.
+MERIVA COPILOT 4.0.1 — APEX · REVISIÓN VALIDADA
+Chevrolet Meriva Comfort 2005 · 1.8 8V
+24 de diciembre de 2026
+Evolución independiente de MERIVA COPILOT 3.2 PRO
+================================================
 
-ACTUALIZAR LA APP
-1. En la versión actual: Ajustes > Exportar respaldo JSON. Guárdalo.
-   NO borres almacenamiento ni desinstales la app.
-2. Descomprime el ZIP. Debes ver ocho archivos:
-   index.html, copilot-pro.js, hidalgo-plan.js, sw.js, manifest.json,
-   icon-192.png, icon-512.png y LEEME.txt.
-3. En el repositorio GitHub meriva-copilot, rama main, abre Code >
-   Add file > Upload files. Sube esos ocho archivos a la raíz.
-   Conserva .github/workflows/static.yml y la configuración de Pages.
-   IMPORTANTE: NO subas el archivo separado de destino privado a GitHub.
-4. Confirma cambios; espera la publicación exitosa en Actions.
-5. Abre https://gamboacesar937-netizen.github.io/meriva-copilot/
-   Cierra y vuelve a abrir. Comprueba que diga COPILOT PRO 3.2.
-   Si todavía muestra 3.1, refresca Chrome o Ajustes > actualizar.
-   No borres datos sin respaldo. El almacenamiento conserva la clave de
-   la versión 2.0 y sus gastos, bitácora y preferencias.
+ANTES DE ACTUALIZAR
+1. Abre tu Copilot actual > Ajustes > Exportar respaldo JSON. Guárdalo.
+2. No desinstales ni borres el almacenamiento.
+3. Descomprime este ZIP. Sube los archivos que están en su raíz a:
+   https://github.com/gamboacesar937-netizen/meriva-copilot
+   Rama main > Add file > Upload files. Reemplaza los archivos anteriores.
+   Conserva la carpeta .github/workflows y la configuración de Pages.
+4. Confirma el commit. Espera el éxito de GitHub Actions.
+5. Abre desde Chrome:
+   https://gamboacesar937-netizen.github.io/meriva-copilot/
+   Comprueba que el encabezado diga MERIVA APEX / COPILOT 4.0.1.
+   Si aparece la versión anterior, cierra y vuelve a abrir. En Ajustes,
+   puedes solicitar actualizar. Nunca borres datos sin respaldo.
+6. Desde Chrome, usa Instalar aplicación / Añadir a pantalla de inicio.
 
-CONFIGURAR LA CASA DE TUS SUEGROS (OBLIGATORIO ANTES DE NAVEGAR)
-6. Descarga el archivo separado Destino-Privado-Hidalgo.json. En la
-   aplicación entra a Viaje > Importar destino privado y selecciónalo.
-   También puedes pegar las coordenadas exactas dadas en el chat y
-   pulsar Guardar coordenadas. No necesitas importar un respaldo completo.
-   Una configuración de la versión 3.1 requiere reconfirmación, porque
-   el último enlace difiere del anterior unos 2.8 metros.
-7. Comprueba que Navegar ruta oficial esté habilitado y abre el mapa.
-   Confirma el pin en Cuautepec. Los datos se guardan localmente, nunca
-   en el código público. Al abrir Maps compartes las coordenadas con
-   Google. Los respaldos JSON pueden incluir el destino privado.
-8. Google Maps: desactiva Evitar peajes. Verifica MEX 15D y Arco Norte.
-   No aceptes desvíos por libre o retornos para cargar, salvo que la
-   seguridad y las indicaciones de autoridades te lo exijan.
+NOVEDADES
+• Cockpit digital, tres estilos (ámbar, hielo, sport), modo nocturno.
+• Modelo 3D estilizado e interactivo de Meriva. Arrastra horizontalmente,
+  gira con el botón y elige color. No es un escaneo ni réplica exacta.
+• Centro técnico: guía offline de 7 síntomas, mediciones manuales,
+  intervalos personalizados por kilometraje y calculadora de consumo.
+• Trayectos: activa GPS, pulsa Iniciar registro y, antes de cerrar, pulsa
+  Guardar trayecto. Si cierras accidentalmente, el trayecto activo
+  se recupera como pausa y puedes continuarlo o guardarlo. Historial local
+  con distancia acumulada, tiempo
+  transcurrido y CSV. No guarda coordenadas de esos trayectos.
+• La simulación sigue separada del recorrido real.
+• Backups JSON incluyen los nuevos registros y conservan compatibilidad
+  con versiones 1.0, 2.0, 3.0, 3.1, 3.2 y 4.0.
+• Conserva plan Hidalgo, ruta esquemática, voz, gastos, seguridad,
+  diagnóstico manual, odómetro, historial mecánico y destino privado.
 
-PLAN Y SEGURIDAD
-- Viaje para 3 personas: 9 km/L conservadores, $25/L como presupuesto.
-- Escenario 40 L: parada de respaldo en Jamay; 45 L solo si inspección
-  profesional confirma que el tanque y el sistema están en condiciones.
-- Ida: Jamay, Trébol 2 Sur, Hidrosina 982 Tula Sur.
-- Regreso: Hidrosina 981 Tula Norte, La Conquista Copándaro.
-- Si sospechas fuga de gasolina o hay olor/derrame, no salgas ni cargues
-  hasta inspeccionar y reparar. No fuerces el llenado.
-- Las cargas son escenarios, no lecturas de sensor ni órdenes de carga.
-- Casetas principales: $828 + $140 + $398 = $1,366. Con margen de
-  acceso Guadalajara–Zapotlanejo $80: $1,446. Reserva $1,500 por sentido.
-- Presupuesto conserva $7,000 efectivo y $10,000 disponibles en cuenta.
-- Aplica el plan si deseas actualizar las preferencias de viaje.
-  No registra gasolina, gastos, odómetro ni modifica la bitácora.
-- En Seguridad marca únicamente las verificaciones realizadas.
-- En Ruta el trazado central se simplificó y excluye extremos residenciales.
-  La alerta opcional de corredor usa 2 km, tres lecturas, 30 segundos;
-  no detecta vías paralelas cercanas ni confirma uso de autopista.
-- Prueba voz y GPS estacionado, prueba y cierra el simulador; descarga
-  mapas offline de Google Maps. Abre la app con Internet antes de salir
-  y comprueba que abre sin Internet.
-- Para regresar selecciona Ruta > Regreso. Revalida accesos y cierres.
-- No manipules el celular conduciendo; que tu acompañante lo use.
+PRIVACIDAD Y VIAJE
+No publiques el JSON de respaldo: puede incluir el destino privado.
+La ruta de Hidalgo solo funciona con la configuración privada ya guardada
+o importada desde Viaje. No se incluye domicilio ni coordenada privada
+exacta nueva en el ZIP. La planificación anterior tiene referencias
+del 22 dic de 2026 y no es información en vivo. Si estás de regreso,
+selecciona Ruta > Regreso y confirma. Google Maps debe encargarse de
+navegar (puedes descargar mapas de Google Maps antes de viajar).
 
 LÍMITES
-La app no lee ECU, tanque, odómetro ni sensores reales. GPS, voz y bloqueo
-de pantalla dependen del teléfono y sus permisos. Los kilómetros, ETA,
-precio, horarios y tarifas son estimaciones y referencias del 22 dic 2026,
-no tránsito en vivo ni navegación de giro. Usa Maps como navegador.
-No certifica que el vehículo esté apto para viajar.
+No es una APK Android nativa ni un launcher de estéreo. Es una PWA.
+No conecta por Bluetooth clásico al ELM327 ni lee sensores de la ECU.
+No inventa RPM, voltaje, temperatura o nivel de combustible. Clima
+exterior y temperatura del motor son cosas diferentes.
+Los intervalos de servicio son definidos por el usuario, no oficiales.
+El modelo 3D es una ilustración original generada con geometría 3D.
+Sin internet funciona la interfaz después de una carga exitosa en HTTPS,
+si el navegador conserva la caché. No contiene cartografía descargable
+ni navegación de giro propia.
+GPS depende de permisos, señal y app visible. La distancia es estimada;
+no sustituye el odómetro. El trayecto activo se conserva mientras el navegador mantenga sus datos;
+reactiva GPS si deseas continuarlo. No registra en segundo plano. No uses el teléfono al conducir.
+No conduzcas si hay olor fuerte o fuga de combustible; solicita revisión.
+No manipules el teléfono en marcha. Configura todo estacionado.
+
+VALIDACIÓN REAL DE NAVEGADOR — 24 DIC 2026
+Se realizaron 16 pruebas automáticas en Chrome con datos ficticios:
+- Migración 3.2 conserva gastos, mantenimiento y kilometraje.
+- Registro manual válido y rechazo de valores fuera de rango.
+- Intervalos por kilometraje.
+- Consumo 100 km / 10 L = 10 km/L; a $25/L = $2.50/km.
+- Simulación aislada del recorrido real.
+- GPS simulado suma distancia y calcula 54 km/h desde la señal de prueba.
+- Trayecto activo guardado, recuperado tras recarga y archivado una sola vez.
+- Exportación JSON con registros, CSV, importación inválida rechazada
+  y restauración de respaldo válida con recarga.
+- Service worker activo y los 9 recursos precargados.
+- Pantalla de escritorio sin desbordamiento horizontal.
+Se verificaron además las siete pestañas y el modo carretera a 360, 390
+y 844 px (horizontal); se inspeccionó visualmente escritorio y móvil,
+se corrigió la perspectiva del modelo 3D y se probó cambio de color,
+giro, temas, diagnóstico y persistencia.
+Prueba adicional: al retirar temporalmente el HTML del servidor,
+Chrome abrió la interfaz desde la caché y conservó registros visibles.
+Pruebas de GPS con posiciones simuladas; no se condujo un vehículo real.
+Faltan validación física del GPS y voz de tu teléfono y prueba sin red
+en tu dispositivo. No hay OBD real ni cartografía offline interna.
+El ZIP no contiene datos de prueba ni páginas del banco de pruebas.

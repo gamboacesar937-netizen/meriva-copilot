@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Meriva Copilot 3.2 PRO",
-  "short_name": "Meriva Copilot",
-  "description": "Copiloto de viaje y bitácora mecánica personal",
+  "name": "Meriva Copilot 4.0.1 APEX",
+  "short_name": "Meriva APEX",
+  "description": "Cockpit digital y centro técnico personal",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#080e18",
-  "theme_color": "#0b1521",
+  "background_color": "#090c12",
+  "theme_color": "#090c12",
   "lang": "es-MX",
   "icons": [
     {

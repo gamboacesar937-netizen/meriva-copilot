@@ -1,9 +1,24 @@
-const CACHE='meriva-copilot-v32-hidalgo-20261222';
-const FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./copilot-pro.js?v=32','./hidalgo-plan.js?v=32'];
+const CACHE='meriva-copilot-v401-apex-final-20261224';
+const FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./copilot-pro.js?v=401f','./hidalgo-plan.js?v=401f','./apex.js?v=401f','./apex.css?v=401f'];
+const HOME=new URL('./',self.registration.scope).pathname;
+const INDEX=new URL('./index.html',self.registration.scope).pathname;
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('meriva-copilot')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
- if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;
- if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).then(r=>{if(r.ok){let copy=r.clone();e.waitUntil(caches.open(CACHE).then(c=>c.put('./index.html',copy)))}return r}).catch(()=>caches.match('./index.html')));return}
- e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));
+ const u=new URL(e.request.url);
+ if(e.request.method!=='GET'||u.origin!==self.location.origin)return;
+ if(e.request.mode==='navigate'){
+  // Solo la aplicación principal puede actualizar su shell offline.
+  // No sustituir index.html por otra página servida bajo el mismo origen.
+  if(u.pathname!==HOME&&u.pathname!==INDEX)return;
+  e.respondWith(fetch(e.request).then(r=>{
+   if(r.ok&&r.headers.get('content-type')?.includes('text/html')){
+    const copy=r.clone();e.waitUntil(caches.open(CACHE).then(c=>c.put('./index.html',copy)));
+   }
+   if(!r.ok)return caches.open(CACHE).then(c=>c.match('./index.html')).then(saved=>saved||r);
+   return r;
+  }).catch(()=>caches.open(CACHE).then(c=>c.match('./index.html'))));
+  return;
+ }
+ e.respondWith(caches.open(CACHE).then(c=>c.match(e.request)).then(r=>r||fetch(e.request)));
 });

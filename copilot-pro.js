@@ -82,7 +82,7 @@
   const flags=['restWarn','fuelWarn','voice','vibration','night','corridor','fuelConfirmed'];
   function normalize(raw){
     if(!raw||Object.getPrototypeOf(raw)!==Object.prototype)throw Error('El respaldo debe ser un objeto JSON.');
-    if(!['1.0','2.0','3.0','3.1','3.2'].includes(String(raw.version)))throw Error('Versión de respaldo no compatible.');
+    if(!['1.0','2.0','3.0','3.1','3.2','4.0','4.0.1'].includes(String(raw.version)))throw Error('Versión de respaldo no compatible.');
     if(!('km'in raw)||!('eff'in raw))throw Error('Faltan datos de recorrido.');
     const out={...defaults};
     for(const [k,[lo,hi]]of Object.entries(ranges))if(k in raw){
@@ -113,6 +113,16 @@
     out.expenses=arr('expenses',e=>itemOK(e)&&finite(e.amount,.01,1e6)&&validText(e.category,80)&&validText(e.note,500)?{id:e.id,amount:e.amount,category:e.category,note:e.note,date:e.date}:null);
     out.maintenance=arr('maintenance',e=>itemOK(e)&&validText(e.text,500)&&(e.odo===null||finite(e.odo,0,9999999))?{id:e.id,text:e.text,odo:e.odo,date:e.date}:null);
     out.diagnostics=arr('diagnostics',e=>itemOK(e)&&validText(e.type,100)&&validText(e.text,500)?{id:e.id,type:e.type,text:e.text,date:e.date}:null);
+    if('apexTheme' in raw && ['amber','ice','red'].includes(raw.apexTheme))out.apexTheme=raw.apexTheme;
+    if('modelColor' in raw && ['silver','black','blue','red','white'].includes(raw.modelColor))out.modelColor=raw.modelColor;
+    if('apexActiveTrip' in raw && raw.apexActiveTrip!==null){
+      const a=raw.apexActiveTrip;
+      if(!a||!finite(a.start,0,Date.now()+60000)||!finite(a.startKm,0,out.km))throw Error('Trayecto activo inválido.');
+      out.apexActiveTrip={start:a.start,startKm:a.startKm};
+    }
+    out.apexTrips=arr('apexTrips',e=>itemOK(e)&&finite(e.km,0,1e7)&&finite(e.seconds,0,1e8)?{id:e.id,date:e.date,km:e.km,seconds:e.seconds}:null);
+    out.apexMeasurements=arr('apexMeasurements',e=>itemOK(e)&&['battery','rpm','temp','oil'].includes(e.type)&&validText(e.value,40)&&validText(e.note,150)?{id:e.id,date:e.date,type:e.type,value:e.value,note:e.note}:null);
+    out.apexServices=arr('apexServices',e=>itemOK(e)&&validText(e.name,80)&&finite(e.odo,0,9999999)&&finite(e.interval,1,999999)?{id:e.id,date:e.date,name:e.name,odo:e.odo,interval:e.interval}:null);
     return out;
   }
   $('import').onclick=()=>{

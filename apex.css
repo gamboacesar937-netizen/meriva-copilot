@@ -1,0 +1,88 @@
+:root{--bg:#090c12;--panel:#111720;--sub:#0c1119;--line:#273342;--mut:#9aa8ba;--fg:#f2f5f9;--mint:#f9bb55;--blue:#91bfff;--warn:#ffd293;--accent-rgb:249,187,85}
+body[data-theme="ice"]{--mint:#69e9f4;--accent-rgb:105,233,244}
+body[data-theme="red"]{--mint:#ff7374;--accent-rgb:255,115,116}
+body{background:#090c12;background-image:radial-gradient(ellipse at 70% 0%,#202a39 0,transparent 48%);background-attachment:fixed}
+body.night{--fg:#c0c7d1;--mut:#8793a4;--panel:#0d121a;--sub:#080b10;--line:#202a36;filter:none}
+main{max-width:1240px;padding:20px 24px 112px}
+header{padding:6px 0 18px;border-bottom:1px solid var(--line);margin-bottom:23px}
+.brand{font-size:10px;letter-spacing:3px}h1{font-weight:860;font-size:30px;letter-spacing:-.8px;line-height:1.1}h1 .apex{font-weight:350;color:var(--mint)}
+header .pill{background:var(--sub);color:var(--mint)}
+.dash-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.dash-top h2,.section-intro h2{font-size:25px;letter-spacing:-.7px;margin:0 0 3px}.dash-controls{display:flex;gap:7px}.dash-controls button{min-height:39px;background:var(--panel);padding:6px 13px;font-size:12px}
+.cockpit-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px}.cockpit-grid>.card{margin:0;min-width:0}
+.road-banner{grid-column:1/-1;background:#111923;padding:12px 16px}.road-banner strong{font-weight:650}.road-banner button{max-width:none;background:var(--sub)}
+.card{border-radius:17px;background:var(--panel);box-shadow:none;padding:19px}.hero{background:linear-gradient(150deg,#1b2430 0%,#111720 68%)}.night .hero{background:var(--panel)}
+.cockpit-speed{grid-row:span 2;position:relative;overflow:hidden}.cockpit-speed:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 24%,rgba(var(--accent-rgb),.10),transparent 40%)}
+.eyebrow{font-size:10px;letter-spacing:1.8px}.signal-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mint);margin-right:5px;box-shadow:0 0 8px var(--mint)}
+.hero .gauge{max-width:390px;margin:12px auto 16px}.gauge svg{overflow:visible}.gauge .digits{font-size:clamp(64px,9vw,92px);font-weight:850;letter-spacing:-5px;top:29%}.gauge .units{top:68%;font-size:11px}.speed-source{position:absolute;width:100%;text-align:center;top:80%;color:var(--mint);font-size:9px;font-weight:750;letter-spacing:1.35px}
+#arc{stroke-width:10;filter:drop-shadow(0 0 6px rgba(var(--accent-rgb),.4));transition:stroke-dasharray .28s ease}
+.stats{gap:9px}.stat{border:1px solid var(--line);background:var(--sub);border-radius:11px;padding:12px}.stat b{font-size:25px;font-weight:740}.stat small{font-size:11px;line-height:1.3;margin-top:4px}
+button,a.btn{background:#1c2634;border-color:#354353;border-radius:10px}button.primary{color:#111720;background:var(--mint)}button:hover:not(:disabled),a.btn:hover{border-color:var(--mint)}button:disabled{opacity:.42}.status{font-size:13px}
+.vehicle-render{position:relative}.vehicle-render h2{font-size:24px;margin:10px 0 0;letter-spacing:-.8px}.model-stage{position:relative;overflow:hidden;border-radius:12px;background:radial-gradient(ellipse at center,#27344170,transparent 70%);margin:4px -5px}.model-stage canvas{width:100%;display:block;touch-action:pan-y;cursor:grab}.model-stage canvas:active{cursor:grabbing}.model-label{position:absolute;bottom:5px;left:0;right:0;text-align:center;color:var(--mut);font-size:9px;letter-spacing:1.6px;pointer-events:none}
+.model-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}.model-actions button{min-height:38px;padding:8px 14px;font-size:12px}.model-actions label{display:flex;align-items:center;gap:8px}.model-actions select{min-width:100px;margin:0;padding:8px}.vehicle-meta{display:grid;grid-template-columns:repeat(3,1fr);margin-top:15px;padding:12px 0 0;border-top:1px solid var(--line);gap:6px}.vehicle-meta small{display:block;font-size:9px;letter-spacing:1px}.vehicle-meta b{font-size:15px;display:block;margin-top:4px}
+.telemetry-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.telemetry-list>div{padding:11px 9px;background:var(--sub);border:1px solid var(--line);border-radius:10px}.telemetry-list span,.telemetry-list small{display:block;font-size:10px;color:var(--mut)}.telemetry-list b{font-size:22px;display:block;margin:7px 0;font-variant-numeric:tabular-nums}.disconnected{color:#ffb8a0;border-color:#70433f}.apex-telemetry .row button{min-height:35px;font-size:12px;padding:6px 10px}.apex-telemetry h2{margin:0}.road-plan .stats{margin-top:10px}.road-next h2{font-size:21px}.apex-capture h2{margin:0}.apex-capture .stats{margin-top:12px}
+.tabs{background:#0c1119ee;backdrop-filter:blur(14px);padding-top:7px}.tabs button{border-radius:9px;font-size:11px;max-width:150px}.tabs button[aria-selected=true]{background:rgba(var(--accent-rgb),.12);box-shadow:inset 0 2px var(--mint)}
+.section-intro{margin:0 0 12px}.section-intro p{color:var(--mut)}.page:not(#home){max-width:900px;margin:auto}.lab-hero{background:linear-gradient(125deg,#222934,var(--panel))}.lab-hero h2{margin:8px 0 0}.guide{margin:14px 0;border-radius:12px;background:var(--sub);padding:13px;border:1px solid var(--line)}.guide h3{margin:0 0 8px;color:var(--mint)}.guide ol{padding-left:20px;margin:8px 0}.guide li{padding:5px 0;line-height:1.45}.apex-entry{border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;overflow-wrap:anywhere}.apex-entry>div{min-width:0}.apex-entry small{display:block;margin-top:4px}.apex-entry button{flex-shrink:0;font-size:11px;min-height:34px;padding:5px 9px}.apex-empty{padding:12px 0;color:var(--mut);font-size:13px}
+.road-mode #home .cockpit-grid{grid-template-columns:1fr;max-width:840px;margin:auto}.road-mode #home .cockpit-speed{grid-row:auto}.road-mode #home .road-plan,.road-mode #home .road-next{grid-column:1}
+.road-mode #home .vehicle-render,.road-mode #home .apex-telemetry,.road-mode #home .apex-capture{display:none}
+@media(max-width:760px){main{padding:15px 12px 105px}.cockpit-grid{grid-template-columns:1fr;gap:11px}.cockpit-speed{grid-row:auto}.road-banner{padding:11px}.card{padding:15px}.vehicle-render{order:2}.apex-telemetry{order:1}.road-plan,.road-next{order:3}.apex-capture{order:4}.cockpit-grid>.card:last-child{order:5}.hero .gauge{max-width:310px}.gauge .digits{font-size:75px}.tabs button{font-size:9px}.tabs button span{font-size:20px}.dash-top{margin-bottom:11px}.dash-top h2{font-size:22px}header{margin-bottom:14px;padding-bottom:12px}.brand{letter-spacing:2px}h1{font-size:26px}.stat b{font-size:23px}}
+@media(max-width:360px){.tabs button{font-size:8px}.tabs button span{font-size:17px}.stat b{font-size:20px}.gauge .digits{font-size:65px}.telemetry-list b{font-size:19px}.road-banner strong{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* QA refinement: keep the primary driving controls on the first screen. */
+@media(min-width:761px){
+ main{padding-top:15px}
+ header{padding-bottom:12px;margin-bottom:15px}
+ .dash-top{margin-bottom:11px}
+ .road-banner{padding:10px 14px}
+ .cockpit-speed .gauge{max-width:320px;margin:7px auto 9px}
+ .cockpit-speed .gauge .digits{font-size:80px;top:29%}
+ .cockpit-speed .stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ .cockpit-speed .stat{padding:10px}
+ .cockpit-speed .stat b{font-size:clamp(17px,1.8vw,24px)}
+ .cockpit-speed .stat small{font-size:11px}
+ .vehicle-render .model-stage{max-height:240px;display:flex;align-items:center;justify-content:center}
+ .vehicle-render canvas{max-width:420px}
+ .vehicle-render h2{font-size:21px}
+ .cockpit-speed{grid-row:span 2}
+ .road-mode #home .cockpit-speed .gauge{max-width:390px}
+}
+@media(max-width:760px){
+ main{padding-top:11px}
+ header{margin-bottom:10px;padding-bottom:9px}
+ .dash-top{margin-bottom:8px}
+ .road-banner strong{margin:3px 0}
+ .road-banner{padding:9px 10px;gap:8px}
+ .road-banner button{min-height:43px;max-width:108px}
+ .cockpit-speed .gauge{max-width:280px;margin:3px auto 8px}
+ .cockpit-speed .gauge .digits{font-size:67px}
+ .cockpit-speed .stat{padding:9px}
+ .cockpit-speed .stat b{font-size:21px}
+ .cockpit-speed .status{margin-top:8px}
+ .cockpit-speed .buttons{margin-top:9px}
+ .cockpit-speed button,.cockpit-speed a.btn{min-height:44px}
+ .cockpit-speed .warning{font-size:11px}
+ .road-mode #home .cockpit-speed .gauge .digits{font-size:75px}
+}
+@media (orientation:landscape) and (max-height:550px){
+ .road-mode main{padding:7px 12px 75px}
+ .road-mode main>header,.road-mode .dash-top{display:none}
+ .road-mode #home .cockpit-grid{max-width:none;grid-template-columns:1fr}
+ .road-mode #home .road-banner{padding:6px 12px}
+ .road-mode #home .road-banner strong{margin:2px 0}
+ .road-mode #home .cockpit-speed{display:grid;grid-template-columns:minmax(190px,.85fr) minmax(0,1.3fr);gap:5px 12px;padding:11px}
+ .road-mode #home .cockpit-speed>.row{grid-column:1/-1}
+ .road-mode #home .cockpit-speed>.gauge{grid-column:1;grid-row:2/5;max-width:250px;width:100%;margin:0;align-self:center}
+ .road-mode #home .cockpit-speed>.gauge .digits{font-size:60px}
+ .road-mode #home .cockpit-speed>.stats{grid-column:2;grid-row:2;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .road-mode #home .cockpit-speed>.stats .stat{padding:8px;min-width:0}
+ .road-mode #home .cockpit-speed>.stats .stat b{font-size:clamp(13px,2vw,21px);overflow-wrap:anywhere}
+ .road-mode #home .cockpit-speed>.status,.road-mode #home .cockpit-speed>#fix{grid-column:2;margin:0}
+ .road-mode #home .cockpit-speed>.buttons,.road-mode #home .cockpit-speed>.warning{grid-column:1/-1;margin:3px 0}
+ .road-mode #home .cockpit-speed button,.road-mode #home .cockpit-speed a.btn{min-height:38px}
+ .road-mode .tabs{padding:3px 8px}.road-mode .tabs button{min-height:44px;padding:4px 2px}
+}
+@media (orientation:landscape) and (max-height:550px) and (max-width:650px){
+ .road-mode #home .cockpit-speed{grid-template-columns:minmax(125px,.8fr) minmax(0,1fr)}
+ .road-mode #home .cockpit-speed>.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .road-mode #home .cockpit-speed>.gauge .digits{font-size:45px}
+}
